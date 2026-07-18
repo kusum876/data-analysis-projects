@@ -15,6 +15,11 @@ Data analysis projects using Python, Pandas, SQL and Excel
   handled missing values and standardized data formats.
 - **File:** Data_Cleaning_in_pandas.ipynb
 
+### 2. World Population Analysis
+- Tools: Python, Pandas, Matplotlib
+- Description: Exploratory data analysis of world 
+  population trends from 1970-2022
+  
 ## Skills
 - 🐍 Python | Pandas | NumPy | Matplotlib
 - 🗄️ SQL | MySQL
